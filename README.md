@@ -1,6 +1,6 @@
 # dsa-from-scratch
 
-![ci](https://github.com/OWNER/dsa-from-scratch/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/roest1/dsa-from-scratch/actions/workflows/ci.yml/badge.svg)
 
 A small, opinionated reference for data structures and algorithms — built from the ground up, with complexity _derived_ rather than asserted and claims _measured_ rather than quoted.
 
